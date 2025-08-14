@@ -1,0 +1,15 @@
+{
+  "name": "nway-millets-studio",
+  "private": true,
+  "version": "0.0.1",
+  "scripts": {
+    "dev": "sanity start",
+    "build": "sanity build",
+    "deploy": "sanity deploy"
+  },
+  "dependencies": {
+    "sanity": "^3.0.0",
+    "@sanity/desk-tool": "^2.0.0",
+    "@sanity/base": "^2.0.0"
+  }
+}
